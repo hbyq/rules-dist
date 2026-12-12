@@ -1,5 +1,6 @@
 production-copilot-host-westus.webpubsub.azure.com
 webchannel-alkalimakersuite-pa.clients6.google.com
+webchannel-alkalimakersuite-pa.clients.google.com
 copilot-telemetry-service.githubusercontent.com
 openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 openaicomproductionae4b.blob.core.windows.net
@@ -8,8 +9,10 @@ production-openaicom-storage.azureedge.net
 daily-cloudcode-pa.sandbox.googleapis.com
 alkalimakersuite-pa.clients6.google.com
 copilot-telemetry.githubusercontent.com
+alkalimakersuite-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.clients.google.com
+antigravity.static.usercontent.goog
 copilot-proxy.githubusercontent.com
 ppl-ai-file-upload.s3.amazonaws.com
 http-intake.logs.us5.datadoghq.com
@@ -18,6 +21,7 @@ alkalicore-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
 daily-cloudcode-pa.googleapis.com
 servd-anthropic-website.b-cdn.net
+alkalicore-pa.clients.google.com
 anthropic.com.cdn.cloudflare.net
 copilot-workspace.githubnext.com
 geminiweb-pa.clients6.google.com
@@ -30,9 +34,11 @@ notebooklm-pa.googleapis.com
 o1158394.ingest.us.sentry.io
 apple-relay.fastly-edge.com
 o207216.ingest.us.sentry.io
+aicode.clients6.google.com
 antigravity.googleapis.com
 apple-relay.cloudflare.com
 o33249.ingest.us.sentry.io
+aicode.clients.google.com
 notebooklm.googleapis.com
 o207216.ingest.sentry.io
 o33249.ingest.sentry.io
@@ -69,6 +75,7 @@ www.bing.com
 .agentclientprotocol.com
 .copilot.cloud.microsoft
 .grazie.aws.intellij.net
+.antigravity.google.com
 .diabrowser.engineering
 .aicode.googleapis.com
 .artificialanalysis.ai
@@ -236,6 +243,7 @@ www.bing.com
 .hf.space
 .kiro.dev
 .manus.im
+.qwen.com
 .sider.ai
 .sora.com
 .syntx.ai
