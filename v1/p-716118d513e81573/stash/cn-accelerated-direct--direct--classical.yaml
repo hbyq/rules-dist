@@ -6,4 +6,3 @@ payload:
   - 'DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$'
   - 'DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$'
   - 'DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$'
-  - 'DOMAIN-REGEX,^(.+\.)*zh\.okaapps\.com$'
