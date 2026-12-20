@@ -102,43 +102,43 @@
       "target": "clash"
     },
     {
-      "bytes": 546579,
-      "entries": 26594,
+      "bytes": 546681,
+      "entries": 26599,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/clash/cn-accelerated-direct--direct--domain-s0.yaml",
       "profile": "p-10306b7a7847c880",
-      "sha256": "082f6e81daf9b021b4c0c84eb45fd4bd5e28bbc463923b35a31f72a8ba0b2c5e",
+      "sha256": "d6075d8b41661f9a71bdf6ccc043a2b5a577fe631377ba746ffcb8dfc4243349",
       "target": "clash"
     },
     {
-      "bytes": 558152,
-      "entries": 27136,
+      "bytes": 558290,
+      "entries": 27143,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/clash/cn-accelerated-direct--direct--domain-s1.yaml",
       "profile": "p-10306b7a7847c880",
-      "sha256": "82c66e912dc721446ee3ffff6e963a0998d5e02ccf80170dc289a443978e31f3",
+      "sha256": "7b2ee732b5ba53a671a8dcb79e6e51ed3ce0e8c76a8dd29552f54d0f1df77287",
       "target": "clash"
     },
     {
-      "bytes": 558296,
-      "entries": 27156,
+      "bytes": 558316,
+      "entries": 27157,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/clash/cn-accelerated-direct--direct--domain-s2.yaml",
       "profile": "p-10306b7a7847c880",
-      "sha256": "fd5ff17f57ad375ab9ae12de43fe9132771740e37c3e3d9701cea8a7fe45dd10",
+      "sha256": "b1000e2aa80abfd6e517f5d8d20bd35a5a44e891616c08d870eafceb0a82c737",
       "target": "clash"
     },
     {
-      "bytes": 559452,
-      "entries": 27186,
+      "bytes": 559535,
+      "entries": 27190,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/clash/cn-accelerated-direct--direct--domain-s3.yaml",
       "profile": "p-10306b7a7847c880",
-      "sha256": "fa5a660ba20d772b92c61a00b9ff1001dbfb1385b75a4d875c15f399af533dcb",
+      "sha256": "67f716a5324d215d338f59d2fba8c763956c9b7eaf77c41248b1f07dd84df6a0",
       "target": "clash"
     },
     {
@@ -412,23 +412,23 @@
       "target": "clash"
     },
     {
-      "bytes": 6432,
-      "entries": 175,
+      "bytes": 6051,
+      "entries": 166,
       "format": "yaml",
       "kind": "classical",
       "path": "v1/p-10306b7a7847c880/clash/reject--reject--classical.yaml",
       "profile": "p-10306b7a7847c880",
-      "sha256": "31146f4e8453e3306e0ad082e1430a58950f765968265e27240b3dfd657df076",
+      "sha256": "876433dfeaa3b1e2d1f9df6de610905ca80e6bf2786151c6cfe44d05eb75f50f",
       "target": "clash"
     },
     {
-      "bytes": 5553,
-      "entries": 225,
+      "bytes": 4565,
+      "entries": 184,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/clash/reject--reject--domain.yaml",
       "profile": "p-10306b7a7847c880",
-      "sha256": "dcb2ce19d6cf979122add4b874e0d940f9bafd6604b84bf0c304e47764f961bf",
+      "sha256": "a75dae56c1473777a6465e9e54689571bf2475f00273574c411dcf711780a30e",
       "target": "clash"
     },
     {
@@ -652,43 +652,43 @@
       "target": "mihomo"
     },
     {
-      "bytes": 140887,
-      "entries": 26594,
+      "bytes": 140988,
+      "entries": 26599,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/mihomo/cn-accelerated-direct--direct--domain-s0.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "893ad0661d1acef87fee41a2e3aebd94b7951e9876f4bed43d52174080d3de56",
+      "sha256": "d7c7aa31b1f4a2f6238c36283c0579684ca4c01a7111547215908dc415bacb00",
       "target": "mihomo"
     },
     {
-      "bytes": 144567,
-      "entries": 27136,
+      "bytes": 144723,
+      "entries": 27143,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/mihomo/cn-accelerated-direct--direct--domain-s1.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "29ff9ffaed1fcb6cc52c151bdb48d00915672e810a38c5c909c1e822a34462d2",
+      "sha256": "9e92325b9b1fcd714cfe14157630a4336e090632dfe4a28c04efa3e0ef009965",
       "target": "mihomo"
     },
     {
-      "bytes": 144102,
-      "entries": 27156,
+      "bytes": 144298,
+      "entries": 27157,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/mihomo/cn-accelerated-direct--direct--domain-s2.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "4e9bcf85081f2d0ad2e3060212f12101e41b5f6e74e2304c2b95827ec56c026d",
+      "sha256": "299b5808c5db491382d2dfcfc6831e65d1ddd26eb6502e1932199a618e1bb757",
       "target": "mihomo"
     },
     {
-      "bytes": 144720,
-      "entries": 27186,
+      "bytes": 144783,
+      "entries": 27190,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/mihomo/cn-accelerated-direct--direct--domain-s3.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "5a3cfb01a764acbb017126c1118b1c64ef6f315aea82340164adcbed87d64c20",
+      "sha256": "34a5bbd9a1842170cc0f1aeba2f85d12e50dae4e1669128a976a63428f67085d",
       "target": "mihomo"
     },
     {
@@ -962,23 +962,23 @@
       "target": "mihomo"
     },
     {
-      "bytes": 6432,
-      "entries": 175,
+      "bytes": 6051,
+      "entries": 166,
       "format": "yaml",
       "kind": "classical",
       "path": "v1/p-10306b7a7847c880/mihomo/reject--reject--classical.yaml",
       "profile": "p-10306b7a7847c880",
-      "sha256": "31146f4e8453e3306e0ad082e1430a58950f765968265e27240b3dfd657df076",
+      "sha256": "876433dfeaa3b1e2d1f9df6de610905ca80e6bf2786151c6cfe44d05eb75f50f",
       "target": "mihomo"
     },
     {
-      "bytes": 2421,
-      "entries": 225,
+      "bytes": 2053,
+      "entries": 184,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/mihomo/reject--reject--domain.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "c702e8255b25412a016c70259aafbf5cb29bde1cbd422cc9968bce4c8e41192f",
+      "sha256": "cf289c800b54454d17dcdb91792b6618ae973267e90a4f16080119b2f6d083d6",
       "target": "mihomo"
     },
     {
@@ -1202,43 +1202,43 @@
       "target": "sing-box"
     },
     {
-      "bytes": 118219,
-      "entries": 26594,
+      "bytes": 118240,
+      "entries": 26599,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/sing-box/cn-accelerated-direct--direct--domain-s0.srs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "e81a02063376e137c1f72a3f70a14c6ef2e3cf0b29121d24b4819db9ac3fff62",
+      "sha256": "e54e9013cf0f9e71c66e338cc593b4809e4aa400f87c04ab6f003a8b2d89715d",
       "target": "sing-box"
     },
     {
-      "bytes": 121280,
-      "entries": 27136,
+      "bytes": 121318,
+      "entries": 27143,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/sing-box/cn-accelerated-direct--direct--domain-s1.srs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "d3e3a90276d5ecb943326a0b965fda8543118dcefdb0531ad4c72e83daa9ed02",
+      "sha256": "d185ed6d71ba907b6dbf094abb2150db2bf8e923f18943a2e5fa7e118be49620",
       "target": "sing-box"
     },
     {
-      "bytes": 121336,
-      "entries": 27156,
+      "bytes": 121377,
+      "entries": 27157,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/sing-box/cn-accelerated-direct--direct--domain-s2.srs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "ed665009a4b47dbf74b398e4a3f1c866385c0cb55efc6987f2e68195d234996e",
+      "sha256": "19a1ab0c3f795fe5c1580dddd08a694469b65fa3872eff7b6e4eff1f37e3d669",
       "target": "sing-box"
     },
     {
-      "bytes": 121376,
-      "entries": 27186,
+      "bytes": 121473,
+      "entries": 27190,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/sing-box/cn-accelerated-direct--direct--domain-s3.srs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "93ad61b8a8f1efa8c8c0ebd6592aa03d0b9f2c6d845e2629638f259e5b3f78a0",
+      "sha256": "d066b8f340407c2bd4a66dad5f9ce1b1162e307a2532af5d53253e1fde32ecd4",
       "target": "sing-box"
     },
     {
@@ -1512,23 +1512,23 @@
       "target": "sing-box"
     },
     {
-      "bytes": 1437,
-      "entries": 175,
+      "bytes": 1345,
+      "entries": 166,
       "format": "srs",
       "kind": "classical",
       "path": "v1/p-10306b7a7847c880/sing-box/reject--reject--classical.srs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "51f5c431cdd63b49fc4cc9c48bdffa35ddb1824393c148595d6a200ae1bba350",
+      "sha256": "ada60d4b86068bddfadbfe34fcc05f520084a422be07c30ab5e9ccd453ac7c8d",
       "target": "sing-box"
     },
     {
-      "bytes": 2268,
-      "entries": 225,
+      "bytes": 1956,
+      "entries": 184,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/sing-box/reject--reject--domain.srs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "f2ca00a0990f7b31eae3b49a741f368891630dc5bea8e32adc43f873c25919f0",
+      "sha256": "d4ff4c028d1aa208d2f091370dd674dc4f2f3cc1f7a52d078e6d5c97cd99c54c",
       "target": "sing-box"
     },
     {
@@ -1742,43 +1742,43 @@
       "target": "stash"
     },
     {
-      "bytes": 140887,
-      "entries": 26594,
+      "bytes": 140988,
+      "entries": 26599,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/stash/cn-accelerated-direct--direct--domain-s0.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "893ad0661d1acef87fee41a2e3aebd94b7951e9876f4bed43d52174080d3de56",
+      "sha256": "d7c7aa31b1f4a2f6238c36283c0579684ca4c01a7111547215908dc415bacb00",
       "target": "stash"
     },
     {
-      "bytes": 144567,
-      "entries": 27136,
+      "bytes": 144723,
+      "entries": 27143,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/stash/cn-accelerated-direct--direct--domain-s1.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "29ff9ffaed1fcb6cc52c151bdb48d00915672e810a38c5c909c1e822a34462d2",
+      "sha256": "9e92325b9b1fcd714cfe14157630a4336e090632dfe4a28c04efa3e0ef009965",
       "target": "stash"
     },
     {
-      "bytes": 144102,
-      "entries": 27156,
+      "bytes": 144298,
+      "entries": 27157,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/stash/cn-accelerated-direct--direct--domain-s2.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "4e9bcf85081f2d0ad2e3060212f12101e41b5f6e74e2304c2b95827ec56c026d",
+      "sha256": "299b5808c5db491382d2dfcfc6831e65d1ddd26eb6502e1932199a618e1bb757",
       "target": "stash"
     },
     {
-      "bytes": 144720,
-      "entries": 27186,
+      "bytes": 144783,
+      "entries": 27190,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/stash/cn-accelerated-direct--direct--domain-s3.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "5a3cfb01a764acbb017126c1118b1c64ef6f315aea82340164adcbed87d64c20",
+      "sha256": "34a5bbd9a1842170cc0f1aeba2f85d12e50dae4e1669128a976a63428f67085d",
       "target": "stash"
     },
     {
@@ -2052,23 +2052,23 @@
       "target": "stash"
     },
     {
-      "bytes": 6432,
-      "entries": 175,
+      "bytes": 6051,
+      "entries": 166,
       "format": "yaml",
       "kind": "classical",
       "path": "v1/p-10306b7a7847c880/stash/reject--reject--classical.yaml",
       "profile": "p-10306b7a7847c880",
-      "sha256": "31146f4e8453e3306e0ad082e1430a58950f765968265e27240b3dfd657df076",
+      "sha256": "876433dfeaa3b1e2d1f9df6de610905ca80e6bf2786151c6cfe44d05eb75f50f",
       "target": "stash"
     },
     {
-      "bytes": 2421,
-      "entries": 225,
+      "bytes": 2053,
+      "entries": 184,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/stash/reject--reject--domain.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "c702e8255b25412a016c70259aafbf5cb29bde1cbd422cc9968bce4c8e41192f",
+      "sha256": "cf289c800b54454d17dcdb91792b6618ae973267e90a4f16080119b2f6d083d6",
       "target": "stash"
     },
     {
@@ -2282,43 +2282,43 @@
       "target": "surge"
     },
     {
-      "bytes": 360412,
-      "entries": 26594,
+      "bytes": 360479,
+      "entries": 26599,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/surge/cn-accelerated-direct--direct--domain-s0.list",
       "profile": "p-10306b7a7847c880",
-      "sha256": "6a22e8a38b0d33d5c877dd0fa379084f18b7758d33932372dd66be60e8e4b4ec",
+      "sha256": "4c8f4cda2004339be3acafd2baa5a9b5de1fc4349577fb05a20b071a1d250c30",
       "target": "surge"
     },
     {
-      "bytes": 368193,
-      "entries": 27136,
+      "bytes": 368282,
+      "entries": 27143,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/surge/cn-accelerated-direct--direct--domain-s1.list",
       "profile": "p-10306b7a7847c880",
-      "sha256": "e0bf066d0fe173d3f4f624a38fa09cf86e17792224d6560903615ad075490077",
+      "sha256": "41dd5a2177345a7bd43fc32f0643e523a8888702c7465434b8dd0f88559418b6",
       "target": "surge"
     },
     {
-      "bytes": 368195,
-      "entries": 27156,
+      "bytes": 368208,
+      "entries": 27157,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/surge/cn-accelerated-direct--direct--domain-s2.list",
       "profile": "p-10306b7a7847c880",
-      "sha256": "205968c3f09e0eec0481aeacc7fc93c3be8b26663d525ed90899250e3d948ed9",
+      "sha256": "9d4aead5a73cab1e7064aafed8bc85ccfc3325d1f3a6825f96159b37e1aa8f0c",
       "target": "surge"
     },
     {
-      "bytes": 369141,
-      "entries": 27186,
+      "bytes": 369196,
+      "entries": 27190,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/surge/cn-accelerated-direct--direct--domain-s3.list",
       "profile": "p-10306b7a7847c880",
-      "sha256": "1de423b96297307dfc72429453a2f8bbe918c9abcd374c4e7d4f2ef869769c8e",
+      "sha256": "f5d31c884143d580a4fd10d6274f487fbc5638642aa15671bf32f799f3ce8b07",
       "target": "surge"
     },
     {
@@ -2592,23 +2592,23 @@
       "target": "surge"
     },
     {
-      "bytes": 5372,
-      "entries": 175,
+      "bytes": 5045,
+      "entries": 166,
       "format": "list",
       "kind": "classical",
       "path": "v1/p-10306b7a7847c880/surge/reject--reject--classical.list",
       "profile": "p-10306b7a7847c880",
-      "sha256": "fef86e58472f3321823008267c0f0869ca3f9e4f917a50d31063b0f98fe33621",
+      "sha256": "fe18ae070d17ad35c9b54d41f01e76e92a8ac48eaab1c07f314b5e6edd108bf7",
       "target": "surge"
     },
     {
-      "bytes": 4050,
-      "entries": 225,
+      "bytes": 3343,
+      "entries": 184,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/surge/reject--reject--domain.list",
       "profile": "p-10306b7a7847c880",
-      "sha256": "096386a480b9ac6b80f1cb7ed586ace52473c4a5579c56a380d10d739146ce26",
+      "sha256": "e2cd4c491f66ccffcd3cfaa11600296a2159bfce77ff19aae7dd43b3fe5a4eaf",
       "target": "surge"
     },
     {
@@ -2832,43 +2832,43 @@
       "target": "clash"
     },
     {
-      "bytes": 546579,
-      "entries": 26594,
+      "bytes": 546681,
+      "entries": 26599,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/clash/cn-accelerated-direct--direct--domain-s0.yaml",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "082f6e81daf9b021b4c0c84eb45fd4bd5e28bbc463923b35a31f72a8ba0b2c5e",
+      "sha256": "d6075d8b41661f9a71bdf6ccc043a2b5a577fe631377ba746ffcb8dfc4243349",
       "target": "clash"
     },
     {
-      "bytes": 558152,
-      "entries": 27136,
+      "bytes": 558290,
+      "entries": 27143,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/clash/cn-accelerated-direct--direct--domain-s1.yaml",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "82c66e912dc721446ee3ffff6e963a0998d5e02ccf80170dc289a443978e31f3",
+      "sha256": "7b2ee732b5ba53a671a8dcb79e6e51ed3ce0e8c76a8dd29552f54d0f1df77287",
       "target": "clash"
     },
     {
-      "bytes": 558296,
-      "entries": 27156,
+      "bytes": 558316,
+      "entries": 27157,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/clash/cn-accelerated-direct--direct--domain-s2.yaml",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "fd5ff17f57ad375ab9ae12de43fe9132771740e37c3e3d9701cea8a7fe45dd10",
+      "sha256": "b1000e2aa80abfd6e517f5d8d20bd35a5a44e891616c08d870eafceb0a82c737",
       "target": "clash"
     },
     {
-      "bytes": 559452,
-      "entries": 27186,
+      "bytes": 559535,
+      "entries": 27190,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/clash/cn-accelerated-direct--direct--domain-s3.yaml",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "fa5a660ba20d772b92c61a00b9ff1001dbfb1385b75a4d875c15f399af533dcb",
+      "sha256": "67f716a5324d215d338f59d2fba8c763956c9b7eaf77c41248b1f07dd84df6a0",
       "target": "clash"
     },
     {
@@ -3142,23 +3142,23 @@
       "target": "clash"
     },
     {
-      "bytes": 6432,
-      "entries": 175,
+      "bytes": 6051,
+      "entries": 166,
       "format": "yaml",
       "kind": "classical",
       "path": "v1/p-5c8fcd618f4a15fc/clash/reject--reject--classical.yaml",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "31146f4e8453e3306e0ad082e1430a58950f765968265e27240b3dfd657df076",
+      "sha256": "876433dfeaa3b1e2d1f9df6de610905ca80e6bf2786151c6cfe44d05eb75f50f",
       "target": "clash"
     },
     {
-      "bytes": 5553,
-      "entries": 225,
+      "bytes": 4565,
+      "entries": 184,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/clash/reject--reject--domain.yaml",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "dcb2ce19d6cf979122add4b874e0d940f9bafd6604b84bf0c304e47764f961bf",
+      "sha256": "a75dae56c1473777a6465e9e54689571bf2475f00273574c411dcf711780a30e",
       "target": "clash"
     },
     {
@@ -3382,43 +3382,43 @@
       "target": "mihomo"
     },
     {
-      "bytes": 140887,
-      "entries": 26594,
+      "bytes": 140988,
+      "entries": 26599,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/mihomo/cn-accelerated-direct--direct--domain-s0.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "893ad0661d1acef87fee41a2e3aebd94b7951e9876f4bed43d52174080d3de56",
+      "sha256": "d7c7aa31b1f4a2f6238c36283c0579684ca4c01a7111547215908dc415bacb00",
       "target": "mihomo"
     },
     {
-      "bytes": 144567,
-      "entries": 27136,
+      "bytes": 144723,
+      "entries": 27143,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/mihomo/cn-accelerated-direct--direct--domain-s1.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "29ff9ffaed1fcb6cc52c151bdb48d00915672e810a38c5c909c1e822a34462d2",
+      "sha256": "9e92325b9b1fcd714cfe14157630a4336e090632dfe4a28c04efa3e0ef009965",
       "target": "mihomo"
     },
     {
-      "bytes": 144102,
-      "entries": 27156,
+      "bytes": 144298,
+      "entries": 27157,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/mihomo/cn-accelerated-direct--direct--domain-s2.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "4e9bcf85081f2d0ad2e3060212f12101e41b5f6e74e2304c2b95827ec56c026d",
+      "sha256": "299b5808c5db491382d2dfcfc6831e65d1ddd26eb6502e1932199a618e1bb757",
       "target": "mihomo"
     },
     {
-      "bytes": 144720,
-      "entries": 27186,
+      "bytes": 144783,
+      "entries": 27190,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/mihomo/cn-accelerated-direct--direct--domain-s3.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "5a3cfb01a764acbb017126c1118b1c64ef6f315aea82340164adcbed87d64c20",
+      "sha256": "34a5bbd9a1842170cc0f1aeba2f85d12e50dae4e1669128a976a63428f67085d",
       "target": "mihomo"
     },
     {
@@ -3692,23 +3692,23 @@
       "target": "mihomo"
     },
     {
-      "bytes": 6432,
-      "entries": 175,
+      "bytes": 6051,
+      "entries": 166,
       "format": "yaml",
       "kind": "classical",
       "path": "v1/p-5c8fcd618f4a15fc/mihomo/reject--reject--classical.yaml",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "31146f4e8453e3306e0ad082e1430a58950f765968265e27240b3dfd657df076",
+      "sha256": "876433dfeaa3b1e2d1f9df6de610905ca80e6bf2786151c6cfe44d05eb75f50f",
       "target": "mihomo"
     },
     {
-      "bytes": 2421,
-      "entries": 225,
+      "bytes": 2053,
+      "entries": 184,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/mihomo/reject--reject--domain.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "c702e8255b25412a016c70259aafbf5cb29bde1cbd422cc9968bce4c8e41192f",
+      "sha256": "cf289c800b54454d17dcdb91792b6618ae973267e90a4f16080119b2f6d083d6",
       "target": "mihomo"
     },
     {
@@ -3932,43 +3932,43 @@
       "target": "sing-box"
     },
     {
-      "bytes": 118219,
-      "entries": 26594,
+      "bytes": 118240,
+      "entries": 26599,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/sing-box/cn-accelerated-direct--direct--domain-s0.srs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "e81a02063376e137c1f72a3f70a14c6ef2e3cf0b29121d24b4819db9ac3fff62",
+      "sha256": "e54e9013cf0f9e71c66e338cc593b4809e4aa400f87c04ab6f003a8b2d89715d",
       "target": "sing-box"
     },
     {
-      "bytes": 121280,
-      "entries": 27136,
+      "bytes": 121318,
+      "entries": 27143,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/sing-box/cn-accelerated-direct--direct--domain-s1.srs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "d3e3a90276d5ecb943326a0b965fda8543118dcefdb0531ad4c72e83daa9ed02",
+      "sha256": "d185ed6d71ba907b6dbf094abb2150db2bf8e923f18943a2e5fa7e118be49620",
       "target": "sing-box"
     },
     {
-      "bytes": 121336,
-      "entries": 27156,
+      "bytes": 121377,
+      "entries": 27157,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/sing-box/cn-accelerated-direct--direct--domain-s2.srs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "ed665009a4b47dbf74b398e4a3f1c866385c0cb55efc6987f2e68195d234996e",
+      "sha256": "19a1ab0c3f795fe5c1580dddd08a694469b65fa3872eff7b6e4eff1f37e3d669",
       "target": "sing-box"
     },
     {
-      "bytes": 121376,
-      "entries": 27186,
+      "bytes": 121473,
+      "entries": 27190,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/sing-box/cn-accelerated-direct--direct--domain-s3.srs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "93ad61b8a8f1efa8c8c0ebd6592aa03d0b9f2c6d845e2629638f259e5b3f78a0",
+      "sha256": "d066b8f340407c2bd4a66dad5f9ce1b1162e307a2532af5d53253e1fde32ecd4",
       "target": "sing-box"
     },
     {
@@ -4242,23 +4242,23 @@
       "target": "sing-box"
     },
     {
-      "bytes": 1437,
-      "entries": 175,
+      "bytes": 1345,
+      "entries": 166,
       "format": "srs",
       "kind": "classical",
       "path": "v1/p-5c8fcd618f4a15fc/sing-box/reject--reject--classical.srs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "51f5c431cdd63b49fc4cc9c48bdffa35ddb1824393c148595d6a200ae1bba350",
+      "sha256": "ada60d4b86068bddfadbfe34fcc05f520084a422be07c30ab5e9ccd453ac7c8d",
       "target": "sing-box"
     },
     {
-      "bytes": 2268,
-      "entries": 225,
+      "bytes": 1956,
+      "entries": 184,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/sing-box/reject--reject--domain.srs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "f2ca00a0990f7b31eae3b49a741f368891630dc5bea8e32adc43f873c25919f0",
+      "sha256": "d4ff4c028d1aa208d2f091370dd674dc4f2f3cc1f7a52d078e6d5c97cd99c54c",
       "target": "sing-box"
     },
     {
@@ -4472,43 +4472,43 @@
       "target": "stash"
     },
     {
-      "bytes": 140887,
-      "entries": 26594,
+      "bytes": 140988,
+      "entries": 26599,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/stash/cn-accelerated-direct--direct--domain-s0.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "893ad0661d1acef87fee41a2e3aebd94b7951e9876f4bed43d52174080d3de56",
+      "sha256": "d7c7aa31b1f4a2f6238c36283c0579684ca4c01a7111547215908dc415bacb00",
       "target": "stash"
     },
     {
-      "bytes": 144567,
-      "entries": 27136,
+      "bytes": 144723,
+      "entries": 27143,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/stash/cn-accelerated-direct--direct--domain-s1.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "29ff9ffaed1fcb6cc52c151bdb48d00915672e810a38c5c909c1e822a34462d2",
+      "sha256": "9e92325b9b1fcd714cfe14157630a4336e090632dfe4a28c04efa3e0ef009965",
       "target": "stash"
     },
     {
-      "bytes": 144102,
-      "entries": 27156,
+      "bytes": 144298,
+      "entries": 27157,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/stash/cn-accelerated-direct--direct--domain-s2.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "4e9bcf85081f2d0ad2e3060212f12101e41b5f6e74e2304c2b95827ec56c026d",
+      "sha256": "299b5808c5db491382d2dfcfc6831e65d1ddd26eb6502e1932199a618e1bb757",
       "target": "stash"
     },
     {
-      "bytes": 144720,
-      "entries": 27186,
+      "bytes": 144783,
+      "entries": 27190,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/stash/cn-accelerated-direct--direct--domain-s3.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "5a3cfb01a764acbb017126c1118b1c64ef6f315aea82340164adcbed87d64c20",
+      "sha256": "34a5bbd9a1842170cc0f1aeba2f85d12e50dae4e1669128a976a63428f67085d",
       "target": "stash"
     },
     {
@@ -4782,23 +4782,23 @@
       "target": "stash"
     },
     {
-      "bytes": 6432,
-      "entries": 175,
+      "bytes": 6051,
+      "entries": 166,
       "format": "yaml",
       "kind": "classical",
       "path": "v1/p-5c8fcd618f4a15fc/stash/reject--reject--classical.yaml",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "31146f4e8453e3306e0ad082e1430a58950f765968265e27240b3dfd657df076",
+      "sha256": "876433dfeaa3b1e2d1f9df6de610905ca80e6bf2786151c6cfe44d05eb75f50f",
       "target": "stash"
     },
     {
-      "bytes": 2421,
-      "entries": 225,
+      "bytes": 2053,
+      "entries": 184,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/stash/reject--reject--domain.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "c702e8255b25412a016c70259aafbf5cb29bde1cbd422cc9968bce4c8e41192f",
+      "sha256": "cf289c800b54454d17dcdb91792b6618ae973267e90a4f16080119b2f6d083d6",
       "target": "stash"
     },
     {
@@ -5012,43 +5012,43 @@
       "target": "surge"
     },
     {
-      "bytes": 360412,
-      "entries": 26594,
+      "bytes": 360479,
+      "entries": 26599,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/surge/cn-accelerated-direct--direct--domain-s0.list",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "6a22e8a38b0d33d5c877dd0fa379084f18b7758d33932372dd66be60e8e4b4ec",
+      "sha256": "4c8f4cda2004339be3acafd2baa5a9b5de1fc4349577fb05a20b071a1d250c30",
       "target": "surge"
     },
     {
-      "bytes": 368193,
-      "entries": 27136,
+      "bytes": 368282,
+      "entries": 27143,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/surge/cn-accelerated-direct--direct--domain-s1.list",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "e0bf066d0fe173d3f4f624a38fa09cf86e17792224d6560903615ad075490077",
+      "sha256": "41dd5a2177345a7bd43fc32f0643e523a8888702c7465434b8dd0f88559418b6",
       "target": "surge"
     },
     {
-      "bytes": 368195,
-      "entries": 27156,
+      "bytes": 368208,
+      "entries": 27157,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/surge/cn-accelerated-direct--direct--domain-s2.list",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "205968c3f09e0eec0481aeacc7fc93c3be8b26663d525ed90899250e3d948ed9",
+      "sha256": "9d4aead5a73cab1e7064aafed8bc85ccfc3325d1f3a6825f96159b37e1aa8f0c",
       "target": "surge"
     },
     {
-      "bytes": 369141,
-      "entries": 27186,
+      "bytes": 369196,
+      "entries": 27190,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/surge/cn-accelerated-direct--direct--domain-s3.list",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "1de423b96297307dfc72429453a2f8bbe918c9abcd374c4e7d4f2ef869769c8e",
+      "sha256": "f5d31c884143d580a4fd10d6274f487fbc5638642aa15671bf32f799f3ce8b07",
       "target": "surge"
     },
     {
@@ -5322,23 +5322,23 @@
       "target": "surge"
     },
     {
-      "bytes": 5372,
-      "entries": 175,
+      "bytes": 5045,
+      "entries": 166,
       "format": "list",
       "kind": "classical",
       "path": "v1/p-5c8fcd618f4a15fc/surge/reject--reject--classical.list",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "fef86e58472f3321823008267c0f0869ca3f9e4f917a50d31063b0f98fe33621",
+      "sha256": "fe18ae070d17ad35c9b54d41f01e76e92a8ac48eaab1c07f314b5e6edd108bf7",
       "target": "surge"
     },
     {
-      "bytes": 4050,
-      "entries": 225,
+      "bytes": 3343,
+      "entries": 184,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/surge/reject--reject--domain.list",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "096386a480b9ac6b80f1cb7ed586ace52473c4a5579c56a380d10d739146ce26",
+      "sha256": "e2cd4c491f66ccffcd3cfaa11600296a2159bfce77ff19aae7dd43b3fe5a4eaf",
       "target": "surge"
     },
     {
@@ -5562,43 +5562,43 @@
       "target": "clash"
     },
     {
-      "bytes": 546579,
-      "entries": 26594,
+      "bytes": 546681,
+      "entries": 26599,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/clash/cn-accelerated-direct--direct--domain-s0.yaml",
       "profile": "p-716118d513e81573",
-      "sha256": "082f6e81daf9b021b4c0c84eb45fd4bd5e28bbc463923b35a31f72a8ba0b2c5e",
+      "sha256": "d6075d8b41661f9a71bdf6ccc043a2b5a577fe631377ba746ffcb8dfc4243349",
       "target": "clash"
     },
     {
-      "bytes": 558152,
-      "entries": 27136,
+      "bytes": 558290,
+      "entries": 27143,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/clash/cn-accelerated-direct--direct--domain-s1.yaml",
       "profile": "p-716118d513e81573",
-      "sha256": "82c66e912dc721446ee3ffff6e963a0998d5e02ccf80170dc289a443978e31f3",
+      "sha256": "7b2ee732b5ba53a671a8dcb79e6e51ed3ce0e8c76a8dd29552f54d0f1df77287",
       "target": "clash"
     },
     {
-      "bytes": 558296,
-      "entries": 27156,
+      "bytes": 558316,
+      "entries": 27157,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/clash/cn-accelerated-direct--direct--domain-s2.yaml",
       "profile": "p-716118d513e81573",
-      "sha256": "fd5ff17f57ad375ab9ae12de43fe9132771740e37c3e3d9701cea8a7fe45dd10",
+      "sha256": "b1000e2aa80abfd6e517f5d8d20bd35a5a44e891616c08d870eafceb0a82c737",
       "target": "clash"
     },
     {
-      "bytes": 559452,
-      "entries": 27186,
+      "bytes": 559535,
+      "entries": 27190,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/clash/cn-accelerated-direct--direct--domain-s3.yaml",
       "profile": "p-716118d513e81573",
-      "sha256": "fa5a660ba20d772b92c61a00b9ff1001dbfb1385b75a4d875c15f399af533dcb",
+      "sha256": "67f716a5324d215d338f59d2fba8c763956c9b7eaf77c41248b1f07dd84df6a0",
       "target": "clash"
     },
     {
@@ -5872,23 +5872,23 @@
       "target": "clash"
     },
     {
-      "bytes": 6432,
-      "entries": 175,
+      "bytes": 6051,
+      "entries": 166,
       "format": "yaml",
       "kind": "classical",
       "path": "v1/p-716118d513e81573/clash/reject--reject--classical.yaml",
       "profile": "p-716118d513e81573",
-      "sha256": "31146f4e8453e3306e0ad082e1430a58950f765968265e27240b3dfd657df076",
+      "sha256": "876433dfeaa3b1e2d1f9df6de610905ca80e6bf2786151c6cfe44d05eb75f50f",
       "target": "clash"
     },
     {
-      "bytes": 5553,
-      "entries": 225,
+      "bytes": 4565,
+      "entries": 184,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/clash/reject--reject--domain.yaml",
       "profile": "p-716118d513e81573",
-      "sha256": "dcb2ce19d6cf979122add4b874e0d940f9bafd6604b84bf0c304e47764f961bf",
+      "sha256": "a75dae56c1473777a6465e9e54689571bf2475f00273574c411dcf711780a30e",
       "target": "clash"
     },
     {
@@ -6112,43 +6112,43 @@
       "target": "mihomo"
     },
     {
-      "bytes": 140887,
-      "entries": 26594,
+      "bytes": 140988,
+      "entries": 26599,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/mihomo/cn-accelerated-direct--direct--domain-s0.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "893ad0661d1acef87fee41a2e3aebd94b7951e9876f4bed43d52174080d3de56",
+      "sha256": "d7c7aa31b1f4a2f6238c36283c0579684ca4c01a7111547215908dc415bacb00",
       "target": "mihomo"
     },
     {
-      "bytes": 144567,
-      "entries": 27136,
+      "bytes": 144723,
+      "entries": 27143,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/mihomo/cn-accelerated-direct--direct--domain-s1.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "29ff9ffaed1fcb6cc52c151bdb48d00915672e810a38c5c909c1e822a34462d2",
+      "sha256": "9e92325b9b1fcd714cfe14157630a4336e090632dfe4a28c04efa3e0ef009965",
       "target": "mihomo"
     },
     {
-      "bytes": 144102,
-      "entries": 27156,
+      "bytes": 144298,
+      "entries": 27157,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/mihomo/cn-accelerated-direct--direct--domain-s2.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "4e9bcf85081f2d0ad2e3060212f12101e41b5f6e74e2304c2b95827ec56c026d",
+      "sha256": "299b5808c5db491382d2dfcfc6831e65d1ddd26eb6502e1932199a618e1bb757",
       "target": "mihomo"
     },
     {
-      "bytes": 144720,
-      "entries": 27186,
+      "bytes": 144783,
+      "entries": 27190,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/mihomo/cn-accelerated-direct--direct--domain-s3.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "5a3cfb01a764acbb017126c1118b1c64ef6f315aea82340164adcbed87d64c20",
+      "sha256": "34a5bbd9a1842170cc0f1aeba2f85d12e50dae4e1669128a976a63428f67085d",
       "target": "mihomo"
     },
     {
@@ -6422,23 +6422,23 @@
       "target": "mihomo"
     },
     {
-      "bytes": 6432,
-      "entries": 175,
+      "bytes": 6051,
+      "entries": 166,
       "format": "yaml",
       "kind": "classical",
       "path": "v1/p-716118d513e81573/mihomo/reject--reject--classical.yaml",
       "profile": "p-716118d513e81573",
-      "sha256": "31146f4e8453e3306e0ad082e1430a58950f765968265e27240b3dfd657df076",
+      "sha256": "876433dfeaa3b1e2d1f9df6de610905ca80e6bf2786151c6cfe44d05eb75f50f",
       "target": "mihomo"
     },
     {
-      "bytes": 2421,
-      "entries": 225,
+      "bytes": 2053,
+      "entries": 184,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/mihomo/reject--reject--domain.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "c702e8255b25412a016c70259aafbf5cb29bde1cbd422cc9968bce4c8e41192f",
+      "sha256": "cf289c800b54454d17dcdb91792b6618ae973267e90a4f16080119b2f6d083d6",
       "target": "mihomo"
     },
     {
@@ -6662,43 +6662,43 @@
       "target": "sing-box"
     },
     {
-      "bytes": 118219,
-      "entries": 26594,
+      "bytes": 118240,
+      "entries": 26599,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/sing-box/cn-accelerated-direct--direct--domain-s0.srs",
       "profile": "p-716118d513e81573",
-      "sha256": "e81a02063376e137c1f72a3f70a14c6ef2e3cf0b29121d24b4819db9ac3fff62",
+      "sha256": "e54e9013cf0f9e71c66e338cc593b4809e4aa400f87c04ab6f003a8b2d89715d",
       "target": "sing-box"
     },
     {
-      "bytes": 121280,
-      "entries": 27136,
+      "bytes": 121318,
+      "entries": 27143,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/sing-box/cn-accelerated-direct--direct--domain-s1.srs",
       "profile": "p-716118d513e81573",
-      "sha256": "d3e3a90276d5ecb943326a0b965fda8543118dcefdb0531ad4c72e83daa9ed02",
+      "sha256": "d185ed6d71ba907b6dbf094abb2150db2bf8e923f18943a2e5fa7e118be49620",
       "target": "sing-box"
     },
     {
-      "bytes": 121336,
-      "entries": 27156,
+      "bytes": 121377,
+      "entries": 27157,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/sing-box/cn-accelerated-direct--direct--domain-s2.srs",
       "profile": "p-716118d513e81573",
-      "sha256": "ed665009a4b47dbf74b398e4a3f1c866385c0cb55efc6987f2e68195d234996e",
+      "sha256": "19a1ab0c3f795fe5c1580dddd08a694469b65fa3872eff7b6e4eff1f37e3d669",
       "target": "sing-box"
     },
     {
-      "bytes": 121376,
-      "entries": 27186,
+      "bytes": 121473,
+      "entries": 27190,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/sing-box/cn-accelerated-direct--direct--domain-s3.srs",
       "profile": "p-716118d513e81573",
-      "sha256": "93ad61b8a8f1efa8c8c0ebd6592aa03d0b9f2c6d845e2629638f259e5b3f78a0",
+      "sha256": "d066b8f340407c2bd4a66dad5f9ce1b1162e307a2532af5d53253e1fde32ecd4",
       "target": "sing-box"
     },
     {
@@ -6972,23 +6972,23 @@
       "target": "sing-box"
     },
     {
-      "bytes": 1437,
-      "entries": 175,
+      "bytes": 1345,
+      "entries": 166,
       "format": "srs",
       "kind": "classical",
       "path": "v1/p-716118d513e81573/sing-box/reject--reject--classical.srs",
       "profile": "p-716118d513e81573",
-      "sha256": "51f5c431cdd63b49fc4cc9c48bdffa35ddb1824393c148595d6a200ae1bba350",
+      "sha256": "ada60d4b86068bddfadbfe34fcc05f520084a422be07c30ab5e9ccd453ac7c8d",
       "target": "sing-box"
     },
     {
-      "bytes": 2268,
-      "entries": 225,
+      "bytes": 1956,
+      "entries": 184,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/sing-box/reject--reject--domain.srs",
       "profile": "p-716118d513e81573",
-      "sha256": "f2ca00a0990f7b31eae3b49a741f368891630dc5bea8e32adc43f873c25919f0",
+      "sha256": "d4ff4c028d1aa208d2f091370dd674dc4f2f3cc1f7a52d078e6d5c97cd99c54c",
       "target": "sing-box"
     },
     {
@@ -7202,43 +7202,43 @@
       "target": "stash"
     },
     {
-      "bytes": 140887,
-      "entries": 26594,
+      "bytes": 140988,
+      "entries": 26599,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/stash/cn-accelerated-direct--direct--domain-s0.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "893ad0661d1acef87fee41a2e3aebd94b7951e9876f4bed43d52174080d3de56",
+      "sha256": "d7c7aa31b1f4a2f6238c36283c0579684ca4c01a7111547215908dc415bacb00",
       "target": "stash"
     },
     {
-      "bytes": 144567,
-      "entries": 27136,
+      "bytes": 144723,
+      "entries": 27143,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/stash/cn-accelerated-direct--direct--domain-s1.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "29ff9ffaed1fcb6cc52c151bdb48d00915672e810a38c5c909c1e822a34462d2",
+      "sha256": "9e92325b9b1fcd714cfe14157630a4336e090632dfe4a28c04efa3e0ef009965",
       "target": "stash"
     },
     {
-      "bytes": 144102,
-      "entries": 27156,
+      "bytes": 144298,
+      "entries": 27157,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/stash/cn-accelerated-direct--direct--domain-s2.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "4e9bcf85081f2d0ad2e3060212f12101e41b5f6e74e2304c2b95827ec56c026d",
+      "sha256": "299b5808c5db491382d2dfcfc6831e65d1ddd26eb6502e1932199a618e1bb757",
       "target": "stash"
     },
     {
-      "bytes": 144720,
-      "entries": 27186,
+      "bytes": 144783,
+      "entries": 27190,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/stash/cn-accelerated-direct--direct--domain-s3.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "5a3cfb01a764acbb017126c1118b1c64ef6f315aea82340164adcbed87d64c20",
+      "sha256": "34a5bbd9a1842170cc0f1aeba2f85d12e50dae4e1669128a976a63428f67085d",
       "target": "stash"
     },
     {
@@ -7512,23 +7512,23 @@
       "target": "stash"
     },
     {
-      "bytes": 6432,
-      "entries": 175,
+      "bytes": 6051,
+      "entries": 166,
       "format": "yaml",
       "kind": "classical",
       "path": "v1/p-716118d513e81573/stash/reject--reject--classical.yaml",
       "profile": "p-716118d513e81573",
-      "sha256": "31146f4e8453e3306e0ad082e1430a58950f765968265e27240b3dfd657df076",
+      "sha256": "876433dfeaa3b1e2d1f9df6de610905ca80e6bf2786151c6cfe44d05eb75f50f",
       "target": "stash"
     },
     {
-      "bytes": 2421,
-      "entries": 225,
+      "bytes": 2053,
+      "entries": 184,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/stash/reject--reject--domain.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "c702e8255b25412a016c70259aafbf5cb29bde1cbd422cc9968bce4c8e41192f",
+      "sha256": "cf289c800b54454d17dcdb91792b6618ae973267e90a4f16080119b2f6d083d6",
       "target": "stash"
     },
     {
@@ -7742,43 +7742,43 @@
       "target": "surge"
     },
     {
-      "bytes": 360412,
-      "entries": 26594,
+      "bytes": 360479,
+      "entries": 26599,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/surge/cn-accelerated-direct--direct--domain-s0.list",
       "profile": "p-716118d513e81573",
-      "sha256": "6a22e8a38b0d33d5c877dd0fa379084f18b7758d33932372dd66be60e8e4b4ec",
+      "sha256": "4c8f4cda2004339be3acafd2baa5a9b5de1fc4349577fb05a20b071a1d250c30",
       "target": "surge"
     },
     {
-      "bytes": 368193,
-      "entries": 27136,
+      "bytes": 368282,
+      "entries": 27143,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/surge/cn-accelerated-direct--direct--domain-s1.list",
       "profile": "p-716118d513e81573",
-      "sha256": "e0bf066d0fe173d3f4f624a38fa09cf86e17792224d6560903615ad075490077",
+      "sha256": "41dd5a2177345a7bd43fc32f0643e523a8888702c7465434b8dd0f88559418b6",
       "target": "surge"
     },
     {
-      "bytes": 368195,
-      "entries": 27156,
+      "bytes": 368208,
+      "entries": 27157,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/surge/cn-accelerated-direct--direct--domain-s2.list",
       "profile": "p-716118d513e81573",
-      "sha256": "205968c3f09e0eec0481aeacc7fc93c3be8b26663d525ed90899250e3d948ed9",
+      "sha256": "9d4aead5a73cab1e7064aafed8bc85ccfc3325d1f3a6825f96159b37e1aa8f0c",
       "target": "surge"
     },
     {
-      "bytes": 369141,
-      "entries": 27186,
+      "bytes": 369196,
+      "entries": 27190,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/surge/cn-accelerated-direct--direct--domain-s3.list",
       "profile": "p-716118d513e81573",
-      "sha256": "1de423b96297307dfc72429453a2f8bbe918c9abcd374c4e7d4f2ef869769c8e",
+      "sha256": "f5d31c884143d580a4fd10d6274f487fbc5638642aa15671bf32f799f3ce8b07",
       "target": "surge"
     },
     {
@@ -8052,23 +8052,23 @@
       "target": "surge"
     },
     {
-      "bytes": 5372,
-      "entries": 175,
+      "bytes": 5045,
+      "entries": 166,
       "format": "list",
       "kind": "classical",
       "path": "v1/p-716118d513e81573/surge/reject--reject--classical.list",
       "profile": "p-716118d513e81573",
-      "sha256": "fef86e58472f3321823008267c0f0869ca3f9e4f917a50d31063b0f98fe33621",
+      "sha256": "fe18ae070d17ad35c9b54d41f01e76e92a8ac48eaab1c07f314b5e6edd108bf7",
       "target": "surge"
     },
     {
-      "bytes": 4050,
-      "entries": 225,
+      "bytes": 3343,
+      "entries": 184,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/surge/reject--reject--domain.list",
       "profile": "p-716118d513e81573",
-      "sha256": "096386a480b9ac6b80f1cb7ed586ace52473c4a5579c56a380d10d739146ce26",
+      "sha256": "e2cd4c491f66ccffcd3cfaa11600296a2159bfce77ff19aae7dd43b3fe5a4eaf",
       "target": "surge"
     },
     {
@@ -8192,7 +8192,7 @@
       "target": "surge"
     }
   ],
-  "generated_at": "2026-12-20T05:08:14+00:00",
+  "generated_at": "2026-12-20T16:10:45+00:00",
   "path_schema": "v1",
   "profile_count": 3,
   "profiles": [
@@ -8227,8 +8227,8 @@
       }
     }
   ],
-  "revision": "ca6422cdce88a88e86fe",
+  "revision": "a38ee794fa8dfdc4668f",
   "schema_version": 1,
-  "total_bytes": 27372939,
-  "total_rule_entries": 2537016
+  "total_bytes": 27365412,
+  "total_rule_entries": 2536521
 }
