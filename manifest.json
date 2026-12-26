@@ -212,13 +212,13 @@
       "target": "clash"
     },
     {
-      "bytes": 511400,
-      "entries": 21182,
+      "bytes": 511439,
+      "entries": 21184,
       "format": "yaml",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/clash/direct-generic--direct--ip.yaml",
       "profile": "p-10306b7a7847c880",
-      "sha256": "ec9cf4470e5ae88c9565bae96dc0c6cdb0640f702e47e24e587f95bcfd410a0e",
+      "sha256": "b8f45087332bc07cd77d3b5d442310a53a2282c38420f5892d9bca49eeea0b9d",
       "target": "clash"
     },
     {
@@ -392,13 +392,13 @@
       "target": "clash"
     },
     {
-      "bytes": 395344,
-      "entries": 17445,
+      "bytes": 395374,
+      "entries": 17446,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/clash/proxy-generic--proxy--domain.yaml",
       "profile": "p-10306b7a7847c880",
-      "sha256": "91f4e5cdb4f077a7981fd959ab36777ede76b4f6c5672ed415b93870ef5f49da",
+      "sha256": "aa4622fdb434d8e12eaa1469cc06a7a2beb212065a796bdc844bd907fdc3d998",
       "target": "clash"
     },
     {
@@ -782,13 +782,13 @@
       "target": "mihomo"
     },
     {
-      "bytes": 52668,
-      "entries": 21182,
+      "bytes": 52410,
+      "entries": 21184,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/mihomo/direct-generic--direct--ip.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "74ca70506b27c1054ffae887ff349c9b632093c81e53d770bcc79bdb0144be5c",
+      "sha256": "1a265cf8109602a28585d517188b34ac516bdd22cc99c089457afadcd0bad12c",
       "target": "mihomo"
     },
     {
@@ -962,13 +962,13 @@
       "target": "mihomo"
     },
     {
-      "bytes": 124291,
-      "entries": 17445,
+      "bytes": 124273,
+      "entries": 17446,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/mihomo/proxy-generic--proxy--domain.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "e116699f4d0eaeb11edc782e0432806db2a7c2c165c82a4da048879a3412cedf",
+      "sha256": "43e66709e0c70a084221d7307050948b399e876ebdf76e96e973d38d27772086",
       "target": "mihomo"
     },
     {
@@ -1352,13 +1352,13 @@
       "target": "sing-box"
     },
     {
-      "bytes": 85607,
-      "entries": 21182,
+      "bytes": 85636,
+      "entries": 21184,
       "format": "srs",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/sing-box/direct-generic--direct--ip.srs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "5fdd0cc072a24f5ca5e578fe629aab1f830bc6ada50aa71b3f7e8d742ef27e79",
+      "sha256": "5d125f05e61b6929e56ef96a90b2e0a22805f6865837aa54cf25c3ef93494006",
       "target": "sing-box"
     },
     {
@@ -1532,13 +1532,13 @@
       "target": "sing-box"
     },
     {
-      "bytes": 106340,
-      "entries": 17445,
+      "bytes": 106391,
+      "entries": 17446,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/sing-box/proxy-generic--proxy--domain.srs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "f74c93de255048a4e8b7cfb164bb7b681cbd3de9d149592d2fe937a42faf22ca",
+      "sha256": "1dceadef3abe86cac7ff09b87f4e3e4e6297650292399c46e561c1fae8824f23",
       "target": "sing-box"
     },
     {
@@ -1912,13 +1912,13 @@
       "target": "stash"
     },
     {
-      "bytes": 52668,
-      "entries": 21182,
+      "bytes": 52410,
+      "entries": 21184,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/stash/direct-generic--direct--ip.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "74ca70506b27c1054ffae887ff349c9b632093c81e53d770bcc79bdb0144be5c",
+      "sha256": "1a265cf8109602a28585d517188b34ac516bdd22cc99c089457afadcd0bad12c",
       "target": "stash"
     },
     {
@@ -2092,13 +2092,13 @@
       "target": "stash"
     },
     {
-      "bytes": 124291,
-      "entries": 17445,
+      "bytes": 124273,
+      "entries": 17446,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/stash/proxy-generic--proxy--domain.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "e116699f4d0eaeb11edc782e0432806db2a7c2c165c82a4da048879a3412cedf",
+      "sha256": "43e66709e0c70a084221d7307050948b399e876ebdf76e96e973d38d27772086",
       "target": "stash"
     },
     {
@@ -2472,13 +2472,13 @@
       "target": "surge"
     },
     {
-      "bytes": 565500,
-      "entries": 21182,
+      "bytes": 565543,
+      "entries": 21184,
       "format": "list",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/surge/direct-generic--direct--ip.list",
       "profile": "p-10306b7a7847c880",
-      "sha256": "fb34573a280e94d086abe37f72cb3dc8d0f25d91a294cfc6d35a9efab2125b44",
+      "sha256": "481b2366b7af9c41b6c922a46f8aca25ffd6d1a6b793f69de157b2bc4ac53d01",
       "target": "surge"
     },
     {
@@ -2652,13 +2652,13 @@
       "target": "surge"
     },
     {
-      "bytes": 273340,
-      "entries": 17445,
+      "bytes": 273362,
+      "entries": 17446,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-10306b7a7847c880/surge/proxy-generic--proxy--domain.list",
       "profile": "p-10306b7a7847c880",
-      "sha256": "8481c4d230f3f1b6b9d0076dbe4b74710fcae32ed77bdf76983b1e41ce045a35",
+      "sha256": "9d802e075427b36a5b27d28264a8fb3b3a473cf3655cfc6770c7a537a0c28e68",
       "target": "surge"
     },
     {
@@ -3042,13 +3042,13 @@
       "target": "clash"
     },
     {
-      "bytes": 511400,
-      "entries": 21182,
+      "bytes": 511439,
+      "entries": 21184,
       "format": "yaml",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/clash/direct-generic--direct--ip.yaml",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "ec9cf4470e5ae88c9565bae96dc0c6cdb0640f702e47e24e587f95bcfd410a0e",
+      "sha256": "b8f45087332bc07cd77d3b5d442310a53a2282c38420f5892d9bca49eeea0b9d",
       "target": "clash"
     },
     {
@@ -3222,13 +3222,13 @@
       "target": "clash"
     },
     {
-      "bytes": 395344,
-      "entries": 17445,
+      "bytes": 395374,
+      "entries": 17446,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/clash/proxy-generic--proxy--domain.yaml",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "91f4e5cdb4f077a7981fd959ab36777ede76b4f6c5672ed415b93870ef5f49da",
+      "sha256": "aa4622fdb434d8e12eaa1469cc06a7a2beb212065a796bdc844bd907fdc3d998",
       "target": "clash"
     },
     {
@@ -3612,13 +3612,13 @@
       "target": "mihomo"
     },
     {
-      "bytes": 52668,
-      "entries": 21182,
+      "bytes": 52410,
+      "entries": 21184,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/mihomo/direct-generic--direct--ip.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "74ca70506b27c1054ffae887ff349c9b632093c81e53d770bcc79bdb0144be5c",
+      "sha256": "1a265cf8109602a28585d517188b34ac516bdd22cc99c089457afadcd0bad12c",
       "target": "mihomo"
     },
     {
@@ -3792,13 +3792,13 @@
       "target": "mihomo"
     },
     {
-      "bytes": 124291,
-      "entries": 17445,
+      "bytes": 124273,
+      "entries": 17446,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/mihomo/proxy-generic--proxy--domain.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "e116699f4d0eaeb11edc782e0432806db2a7c2c165c82a4da048879a3412cedf",
+      "sha256": "43e66709e0c70a084221d7307050948b399e876ebdf76e96e973d38d27772086",
       "target": "mihomo"
     },
     {
@@ -4182,13 +4182,13 @@
       "target": "sing-box"
     },
     {
-      "bytes": 85607,
-      "entries": 21182,
+      "bytes": 85636,
+      "entries": 21184,
       "format": "srs",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/sing-box/direct-generic--direct--ip.srs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "5fdd0cc072a24f5ca5e578fe629aab1f830bc6ada50aa71b3f7e8d742ef27e79",
+      "sha256": "5d125f05e61b6929e56ef96a90b2e0a22805f6865837aa54cf25c3ef93494006",
       "target": "sing-box"
     },
     {
@@ -4362,13 +4362,13 @@
       "target": "sing-box"
     },
     {
-      "bytes": 106340,
-      "entries": 17445,
+      "bytes": 106391,
+      "entries": 17446,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/sing-box/proxy-generic--proxy--domain.srs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "f74c93de255048a4e8b7cfb164bb7b681cbd3de9d149592d2fe937a42faf22ca",
+      "sha256": "1dceadef3abe86cac7ff09b87f4e3e4e6297650292399c46e561c1fae8824f23",
       "target": "sing-box"
     },
     {
@@ -4742,13 +4742,13 @@
       "target": "stash"
     },
     {
-      "bytes": 52668,
-      "entries": 21182,
+      "bytes": 52410,
+      "entries": 21184,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/stash/direct-generic--direct--ip.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "74ca70506b27c1054ffae887ff349c9b632093c81e53d770bcc79bdb0144be5c",
+      "sha256": "1a265cf8109602a28585d517188b34ac516bdd22cc99c089457afadcd0bad12c",
       "target": "stash"
     },
     {
@@ -4922,13 +4922,13 @@
       "target": "stash"
     },
     {
-      "bytes": 124291,
-      "entries": 17445,
+      "bytes": 124273,
+      "entries": 17446,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/stash/proxy-generic--proxy--domain.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "e116699f4d0eaeb11edc782e0432806db2a7c2c165c82a4da048879a3412cedf",
+      "sha256": "43e66709e0c70a084221d7307050948b399e876ebdf76e96e973d38d27772086",
       "target": "stash"
     },
     {
@@ -5302,13 +5302,13 @@
       "target": "surge"
     },
     {
-      "bytes": 565500,
-      "entries": 21182,
+      "bytes": 565543,
+      "entries": 21184,
       "format": "list",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/surge/direct-generic--direct--ip.list",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "fb34573a280e94d086abe37f72cb3dc8d0f25d91a294cfc6d35a9efab2125b44",
+      "sha256": "481b2366b7af9c41b6c922a46f8aca25ffd6d1a6b793f69de157b2bc4ac53d01",
       "target": "surge"
     },
     {
@@ -5482,13 +5482,13 @@
       "target": "surge"
     },
     {
-      "bytes": 273340,
-      "entries": 17445,
+      "bytes": 273362,
+      "entries": 17446,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-5c8fcd618f4a15fc/surge/proxy-generic--proxy--domain.list",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "8481c4d230f3f1b6b9d0076dbe4b74710fcae32ed77bdf76983b1e41ce045a35",
+      "sha256": "9d802e075427b36a5b27d28264a8fb3b3a473cf3655cfc6770c7a537a0c28e68",
       "target": "surge"
     },
     {
@@ -5872,13 +5872,13 @@
       "target": "clash"
     },
     {
-      "bytes": 511400,
-      "entries": 21182,
+      "bytes": 511439,
+      "entries": 21184,
       "format": "yaml",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/clash/direct-generic--direct--ip.yaml",
       "profile": "p-716118d513e81573",
-      "sha256": "ec9cf4470e5ae88c9565bae96dc0c6cdb0640f702e47e24e587f95bcfd410a0e",
+      "sha256": "b8f45087332bc07cd77d3b5d442310a53a2282c38420f5892d9bca49eeea0b9d",
       "target": "clash"
     },
     {
@@ -6052,13 +6052,13 @@
       "target": "clash"
     },
     {
-      "bytes": 395344,
-      "entries": 17445,
+      "bytes": 395374,
+      "entries": 17446,
       "format": "yaml",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/clash/proxy-generic--proxy--domain.yaml",
       "profile": "p-716118d513e81573",
-      "sha256": "91f4e5cdb4f077a7981fd959ab36777ede76b4f6c5672ed415b93870ef5f49da",
+      "sha256": "aa4622fdb434d8e12eaa1469cc06a7a2beb212065a796bdc844bd907fdc3d998",
       "target": "clash"
     },
     {
@@ -6442,13 +6442,13 @@
       "target": "mihomo"
     },
     {
-      "bytes": 52668,
-      "entries": 21182,
+      "bytes": 52410,
+      "entries": 21184,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/mihomo/direct-generic--direct--ip.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "74ca70506b27c1054ffae887ff349c9b632093c81e53d770bcc79bdb0144be5c",
+      "sha256": "1a265cf8109602a28585d517188b34ac516bdd22cc99c089457afadcd0bad12c",
       "target": "mihomo"
     },
     {
@@ -6622,13 +6622,13 @@
       "target": "mihomo"
     },
     {
-      "bytes": 124291,
-      "entries": 17445,
+      "bytes": 124273,
+      "entries": 17446,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/mihomo/proxy-generic--proxy--domain.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "e116699f4d0eaeb11edc782e0432806db2a7c2c165c82a4da048879a3412cedf",
+      "sha256": "43e66709e0c70a084221d7307050948b399e876ebdf76e96e973d38d27772086",
       "target": "mihomo"
     },
     {
@@ -7012,13 +7012,13 @@
       "target": "sing-box"
     },
     {
-      "bytes": 85607,
-      "entries": 21182,
+      "bytes": 85636,
+      "entries": 21184,
       "format": "srs",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/sing-box/direct-generic--direct--ip.srs",
       "profile": "p-716118d513e81573",
-      "sha256": "5fdd0cc072a24f5ca5e578fe629aab1f830bc6ada50aa71b3f7e8d742ef27e79",
+      "sha256": "5d125f05e61b6929e56ef96a90b2e0a22805f6865837aa54cf25c3ef93494006",
       "target": "sing-box"
     },
     {
@@ -7192,13 +7192,13 @@
       "target": "sing-box"
     },
     {
-      "bytes": 106340,
-      "entries": 17445,
+      "bytes": 106391,
+      "entries": 17446,
       "format": "srs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/sing-box/proxy-generic--proxy--domain.srs",
       "profile": "p-716118d513e81573",
-      "sha256": "f74c93de255048a4e8b7cfb164bb7b681cbd3de9d149592d2fe937a42faf22ca",
+      "sha256": "1dceadef3abe86cac7ff09b87f4e3e4e6297650292399c46e561c1fae8824f23",
       "target": "sing-box"
     },
     {
@@ -7572,13 +7572,13 @@
       "target": "stash"
     },
     {
-      "bytes": 52668,
-      "entries": 21182,
+      "bytes": 52410,
+      "entries": 21184,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/stash/direct-generic--direct--ip.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "74ca70506b27c1054ffae887ff349c9b632093c81e53d770bcc79bdb0144be5c",
+      "sha256": "1a265cf8109602a28585d517188b34ac516bdd22cc99c089457afadcd0bad12c",
       "target": "stash"
     },
     {
@@ -7752,13 +7752,13 @@
       "target": "stash"
     },
     {
-      "bytes": 124291,
-      "entries": 17445,
+      "bytes": 124273,
+      "entries": 17446,
       "format": "mrs",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/stash/proxy-generic--proxy--domain.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "e116699f4d0eaeb11edc782e0432806db2a7c2c165c82a4da048879a3412cedf",
+      "sha256": "43e66709e0c70a084221d7307050948b399e876ebdf76e96e973d38d27772086",
       "target": "stash"
     },
     {
@@ -8132,13 +8132,13 @@
       "target": "surge"
     },
     {
-      "bytes": 565500,
-      "entries": 21182,
+      "bytes": 565543,
+      "entries": 21184,
       "format": "list",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/surge/direct-generic--direct--ip.list",
       "profile": "p-716118d513e81573",
-      "sha256": "fb34573a280e94d086abe37f72cb3dc8d0f25d91a294cfc6d35a9efab2125b44",
+      "sha256": "481b2366b7af9c41b6c922a46f8aca25ffd6d1a6b793f69de157b2bc4ac53d01",
       "target": "surge"
     },
     {
@@ -8312,13 +8312,13 @@
       "target": "surge"
     },
     {
-      "bytes": 273340,
-      "entries": 17445,
+      "bytes": 273362,
+      "entries": 17446,
       "format": "list",
       "kind": "domain",
       "path": "v1/p-716118d513e81573/surge/proxy-generic--proxy--domain.list",
       "profile": "p-716118d513e81573",
-      "sha256": "8481c4d230f3f1b6b9d0076dbe4b74710fcae32ed77bdf76983b1e41ce045a35",
+      "sha256": "9d802e075427b36a5b27d28264a8fb3b3a473cf3655cfc6770c7a537a0c28e68",
       "target": "surge"
     },
     {
@@ -8492,7 +8492,7 @@
       "target": "surge"
     }
   ],
-  "generated_at": "2026-12-25T17:29:06+00:00",
+  "generated_at": "2026-12-26T05:28:53+00:00",
   "path_schema": "v1",
   "profile_count": 3,
   "profiles": [
@@ -8527,8 +8527,8 @@
       }
     }
   ],
-  "revision": "30e497420487e625585a",
+  "revision": "53d864448c0a505a6908",
   "schema_version": 1,
-  "total_bytes": 27397236,
-  "total_rule_entries": 2537466
+  "total_bytes": 27396222,
+  "total_rule_entries": 2537511
 }
