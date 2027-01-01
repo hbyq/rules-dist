@@ -32,13 +32,13 @@
       "target": "clash"
     },
     {
-      "bytes": 210,
-      "entries": 9,
+      "bytes": 113,
+      "entries": 5,
       "format": "yaml",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/clash/apns--apns--ip.yaml",
       "profile": "p-10306b7a7847c880",
-      "sha256": "88b154e3a6c97e6410f393476f54723a4c1824e4a48d3875ebb5f2c1e7642906",
+      "sha256": "35b97cf5ae6b7cda0bbb959123969e12112493da082938569041c656a91ecbb7",
       "target": "clash"
     },
     {
@@ -72,13 +72,13 @@
       "target": "clash"
     },
     {
-      "bytes": 108,
-      "entries": 5,
+      "bytes": 205,
+      "entries": 9,
       "format": "yaml",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/clash/apple-general--apple--ip.yaml",
       "profile": "p-10306b7a7847c880",
-      "sha256": "76fe3e8b72afb8712012e8dda188fe1d4e8a973111d84cc4d0f7e2fecd9f26fc",
+      "sha256": "397299ed3120fdcadde3cfd7029e72f17228c3239f922887e6f77dd890bebcab",
       "target": "clash"
     },
     {
@@ -602,13 +602,13 @@
       "target": "mihomo"
     },
     {
-      "bytes": 118,
-      "entries": 9,
+      "bytes": 76,
+      "entries": 5,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/mihomo/apns--apns--ip.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "30034f4f68ede8790b1699be8b0117610ccb93d7c5bd649cb63bd28c318623c7",
+      "sha256": "7666f36ede3c2195e266584575b0e3ae0904d517ec34a5432acc88c63bd021fb",
       "target": "mihomo"
     },
     {
@@ -642,13 +642,13 @@
       "target": "mihomo"
     },
     {
-      "bytes": 83,
-      "entries": 5,
+      "bytes": 84,
+      "entries": 9,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/mihomo/apple-general--apple--ip.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "262c09de0a48d26768ba6a28553c83a4f05a67f74951c03bb45d8b4aa55fbbb5",
+      "sha256": "bcecc7122f548c29cee2dd125658e1f46decb97c81fbb7a21da67c506c035d77",
       "target": "mihomo"
     },
     {
@@ -1172,13 +1172,13 @@
       "target": "sing-box"
     },
     {
-      "bytes": 115,
-      "entries": 9,
+      "bytes": 69,
+      "entries": 5,
       "format": "srs",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/sing-box/apns--apns--ip.srs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "fedcc60c98ca2a26cf1f3a7ae6384b511ec1dd3d067c7024c38dddebdaa52027",
+      "sha256": "12b62f7bb7dd41041573f8a5f6b4f8f2ea80ff84c73c8606acf4acf9117edace",
       "target": "sing-box"
     },
     {
@@ -1213,7 +1213,7 @@
     },
     {
       "bytes": 75,
-      "entries": 5,
+      "entries": 9,
       "format": "srs",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/sing-box/apple-general--apple--ip.srs",
@@ -1732,13 +1732,13 @@
       "target": "stash"
     },
     {
-      "bytes": 118,
-      "entries": 9,
+      "bytes": 76,
+      "entries": 5,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/stash/apns--apns--ip.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "30034f4f68ede8790b1699be8b0117610ccb93d7c5bd649cb63bd28c318623c7",
+      "sha256": "7666f36ede3c2195e266584575b0e3ae0904d517ec34a5432acc88c63bd021fb",
       "target": "stash"
     },
     {
@@ -1772,13 +1772,13 @@
       "target": "stash"
     },
     {
-      "bytes": 83,
-      "entries": 5,
+      "bytes": 84,
+      "entries": 9,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/stash/apple-general--apple--ip.mrs",
       "profile": "p-10306b7a7847c880",
-      "sha256": "262c09de0a48d26768ba6a28553c83a4f05a67f74951c03bb45d8b4aa55fbbb5",
+      "sha256": "bcecc7122f548c29cee2dd125658e1f46decb97c81fbb7a21da67c506c035d77",
       "target": "stash"
     },
     {
@@ -2302,13 +2302,13 @@
       "target": "surge"
     },
     {
-      "bytes": 222,
-      "entries": 9,
+      "bytes": 113,
+      "entries": 5,
       "format": "list",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/surge/apns--apns--ip.list",
       "profile": "p-10306b7a7847c880",
-      "sha256": "7bfb703dc2e825b652301b56f1aed21df03f948be4425d8183f6a718205dc857",
+      "sha256": "3f9a80df925230b009e16f83e69fc49e3838df04c302aec72968d1a1c6cad52a",
       "target": "surge"
     },
     {
@@ -2342,13 +2342,13 @@
       "target": "surge"
     },
     {
-      "bytes": 112,
-      "entries": 5,
+      "bytes": 221,
+      "entries": 9,
       "format": "list",
       "kind": "ip",
       "path": "v1/p-10306b7a7847c880/surge/apple-general--apple--ip.list",
       "profile": "p-10306b7a7847c880",
-      "sha256": "0eefeac384e716f0887fef9c6d7666110dfe61f007025f26be41b7ee66f0e8f7",
+      "sha256": "9727617c1f614aef4c2b099fbb38b194ba468f14de5542a5a576886d27d7cd3c",
       "target": "surge"
     },
     {
@@ -2862,13 +2862,13 @@
       "target": "clash"
     },
     {
-      "bytes": 210,
-      "entries": 9,
+      "bytes": 113,
+      "entries": 5,
       "format": "yaml",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/clash/apns--apns--ip.yaml",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "88b154e3a6c97e6410f393476f54723a4c1824e4a48d3875ebb5f2c1e7642906",
+      "sha256": "35b97cf5ae6b7cda0bbb959123969e12112493da082938569041c656a91ecbb7",
       "target": "clash"
     },
     {
@@ -2902,13 +2902,13 @@
       "target": "clash"
     },
     {
-      "bytes": 108,
-      "entries": 5,
+      "bytes": 205,
+      "entries": 9,
       "format": "yaml",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/clash/apple-general--apple--ip.yaml",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "76fe3e8b72afb8712012e8dda188fe1d4e8a973111d84cc4d0f7e2fecd9f26fc",
+      "sha256": "397299ed3120fdcadde3cfd7029e72f17228c3239f922887e6f77dd890bebcab",
       "target": "clash"
     },
     {
@@ -3432,13 +3432,13 @@
       "target": "mihomo"
     },
     {
-      "bytes": 118,
-      "entries": 9,
+      "bytes": 76,
+      "entries": 5,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/mihomo/apns--apns--ip.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "30034f4f68ede8790b1699be8b0117610ccb93d7c5bd649cb63bd28c318623c7",
+      "sha256": "7666f36ede3c2195e266584575b0e3ae0904d517ec34a5432acc88c63bd021fb",
       "target": "mihomo"
     },
     {
@@ -3472,13 +3472,13 @@
       "target": "mihomo"
     },
     {
-      "bytes": 83,
-      "entries": 5,
+      "bytes": 84,
+      "entries": 9,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/mihomo/apple-general--apple--ip.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "262c09de0a48d26768ba6a28553c83a4f05a67f74951c03bb45d8b4aa55fbbb5",
+      "sha256": "bcecc7122f548c29cee2dd125658e1f46decb97c81fbb7a21da67c506c035d77",
       "target": "mihomo"
     },
     {
@@ -4002,13 +4002,13 @@
       "target": "sing-box"
     },
     {
-      "bytes": 115,
-      "entries": 9,
+      "bytes": 69,
+      "entries": 5,
       "format": "srs",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/sing-box/apns--apns--ip.srs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "fedcc60c98ca2a26cf1f3a7ae6384b511ec1dd3d067c7024c38dddebdaa52027",
+      "sha256": "12b62f7bb7dd41041573f8a5f6b4f8f2ea80ff84c73c8606acf4acf9117edace",
       "target": "sing-box"
     },
     {
@@ -4043,7 +4043,7 @@
     },
     {
       "bytes": 75,
-      "entries": 5,
+      "entries": 9,
       "format": "srs",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/sing-box/apple-general--apple--ip.srs",
@@ -4562,13 +4562,13 @@
       "target": "stash"
     },
     {
-      "bytes": 118,
-      "entries": 9,
+      "bytes": 76,
+      "entries": 5,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/stash/apns--apns--ip.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "30034f4f68ede8790b1699be8b0117610ccb93d7c5bd649cb63bd28c318623c7",
+      "sha256": "7666f36ede3c2195e266584575b0e3ae0904d517ec34a5432acc88c63bd021fb",
       "target": "stash"
     },
     {
@@ -4602,13 +4602,13 @@
       "target": "stash"
     },
     {
-      "bytes": 83,
-      "entries": 5,
+      "bytes": 84,
+      "entries": 9,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/stash/apple-general--apple--ip.mrs",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "262c09de0a48d26768ba6a28553c83a4f05a67f74951c03bb45d8b4aa55fbbb5",
+      "sha256": "bcecc7122f548c29cee2dd125658e1f46decb97c81fbb7a21da67c506c035d77",
       "target": "stash"
     },
     {
@@ -5132,13 +5132,13 @@
       "target": "surge"
     },
     {
-      "bytes": 222,
-      "entries": 9,
+      "bytes": 113,
+      "entries": 5,
       "format": "list",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/surge/apns--apns--ip.list",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "7bfb703dc2e825b652301b56f1aed21df03f948be4425d8183f6a718205dc857",
+      "sha256": "3f9a80df925230b009e16f83e69fc49e3838df04c302aec72968d1a1c6cad52a",
       "target": "surge"
     },
     {
@@ -5172,13 +5172,13 @@
       "target": "surge"
     },
     {
-      "bytes": 112,
-      "entries": 5,
+      "bytes": 221,
+      "entries": 9,
       "format": "list",
       "kind": "ip",
       "path": "v1/p-5c8fcd618f4a15fc/surge/apple-general--apple--ip.list",
       "profile": "p-5c8fcd618f4a15fc",
-      "sha256": "0eefeac384e716f0887fef9c6d7666110dfe61f007025f26be41b7ee66f0e8f7",
+      "sha256": "9727617c1f614aef4c2b099fbb38b194ba468f14de5542a5a576886d27d7cd3c",
       "target": "surge"
     },
     {
@@ -5692,13 +5692,13 @@
       "target": "clash"
     },
     {
-      "bytes": 210,
-      "entries": 9,
+      "bytes": 113,
+      "entries": 5,
       "format": "yaml",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/clash/apns--apns--ip.yaml",
       "profile": "p-716118d513e81573",
-      "sha256": "88b154e3a6c97e6410f393476f54723a4c1824e4a48d3875ebb5f2c1e7642906",
+      "sha256": "35b97cf5ae6b7cda0bbb959123969e12112493da082938569041c656a91ecbb7",
       "target": "clash"
     },
     {
@@ -5732,13 +5732,13 @@
       "target": "clash"
     },
     {
-      "bytes": 108,
-      "entries": 5,
+      "bytes": 205,
+      "entries": 9,
       "format": "yaml",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/clash/apple-general--apple--ip.yaml",
       "profile": "p-716118d513e81573",
-      "sha256": "76fe3e8b72afb8712012e8dda188fe1d4e8a973111d84cc4d0f7e2fecd9f26fc",
+      "sha256": "397299ed3120fdcadde3cfd7029e72f17228c3239f922887e6f77dd890bebcab",
       "target": "clash"
     },
     {
@@ -6262,13 +6262,13 @@
       "target": "mihomo"
     },
     {
-      "bytes": 118,
-      "entries": 9,
+      "bytes": 76,
+      "entries": 5,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/mihomo/apns--apns--ip.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "30034f4f68ede8790b1699be8b0117610ccb93d7c5bd649cb63bd28c318623c7",
+      "sha256": "7666f36ede3c2195e266584575b0e3ae0904d517ec34a5432acc88c63bd021fb",
       "target": "mihomo"
     },
     {
@@ -6302,13 +6302,13 @@
       "target": "mihomo"
     },
     {
-      "bytes": 83,
-      "entries": 5,
+      "bytes": 84,
+      "entries": 9,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/mihomo/apple-general--apple--ip.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "262c09de0a48d26768ba6a28553c83a4f05a67f74951c03bb45d8b4aa55fbbb5",
+      "sha256": "bcecc7122f548c29cee2dd125658e1f46decb97c81fbb7a21da67c506c035d77",
       "target": "mihomo"
     },
     {
@@ -6832,13 +6832,13 @@
       "target": "sing-box"
     },
     {
-      "bytes": 115,
-      "entries": 9,
+      "bytes": 69,
+      "entries": 5,
       "format": "srs",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/sing-box/apns--apns--ip.srs",
       "profile": "p-716118d513e81573",
-      "sha256": "fedcc60c98ca2a26cf1f3a7ae6384b511ec1dd3d067c7024c38dddebdaa52027",
+      "sha256": "12b62f7bb7dd41041573f8a5f6b4f8f2ea80ff84c73c8606acf4acf9117edace",
       "target": "sing-box"
     },
     {
@@ -6873,7 +6873,7 @@
     },
     {
       "bytes": 75,
-      "entries": 5,
+      "entries": 9,
       "format": "srs",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/sing-box/apple-general--apple--ip.srs",
@@ -7392,13 +7392,13 @@
       "target": "stash"
     },
     {
-      "bytes": 118,
-      "entries": 9,
+      "bytes": 76,
+      "entries": 5,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/stash/apns--apns--ip.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "30034f4f68ede8790b1699be8b0117610ccb93d7c5bd649cb63bd28c318623c7",
+      "sha256": "7666f36ede3c2195e266584575b0e3ae0904d517ec34a5432acc88c63bd021fb",
       "target": "stash"
     },
     {
@@ -7432,13 +7432,13 @@
       "target": "stash"
     },
     {
-      "bytes": 83,
-      "entries": 5,
+      "bytes": 84,
+      "entries": 9,
       "format": "mrs",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/stash/apple-general--apple--ip.mrs",
       "profile": "p-716118d513e81573",
-      "sha256": "262c09de0a48d26768ba6a28553c83a4f05a67f74951c03bb45d8b4aa55fbbb5",
+      "sha256": "bcecc7122f548c29cee2dd125658e1f46decb97c81fbb7a21da67c506c035d77",
       "target": "stash"
     },
     {
@@ -7962,13 +7962,13 @@
       "target": "surge"
     },
     {
-      "bytes": 222,
-      "entries": 9,
+      "bytes": 113,
+      "entries": 5,
       "format": "list",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/surge/apns--apns--ip.list",
       "profile": "p-716118d513e81573",
-      "sha256": "7bfb703dc2e825b652301b56f1aed21df03f948be4425d8183f6a718205dc857",
+      "sha256": "3f9a80df925230b009e16f83e69fc49e3838df04c302aec72968d1a1c6cad52a",
       "target": "surge"
     },
     {
@@ -8002,13 +8002,13 @@
       "target": "surge"
     },
     {
-      "bytes": 112,
-      "entries": 5,
+      "bytes": 221,
+      "entries": 9,
       "format": "list",
       "kind": "ip",
       "path": "v1/p-716118d513e81573/surge/apple-general--apple--ip.list",
       "profile": "p-716118d513e81573",
-      "sha256": "0eefeac384e716f0887fef9c6d7666110dfe61f007025f26be41b7ee66f0e8f7",
+      "sha256": "9727617c1f614aef4c2b099fbb38b194ba468f14de5542a5a576886d27d7cd3c",
       "target": "surge"
     },
     {
@@ -8492,7 +8492,7 @@
       "target": "surge"
     }
   ],
-  "generated_at": "2027-01-01T04:56:17+00:00",
+  "generated_at": "2027-01-01T16:56:23+00:00",
   "path_schema": "v1",
   "profile_count": 3,
   "profiles": [
@@ -8527,8 +8527,8 @@
       }
     }
   ],
-  "revision": "2ec81d6a01670365171c",
+  "revision": "2ac11008415e45d13a66",
   "schema_version": 1,
-  "total_bytes": 27427728,
+  "total_bytes": 27427344,
   "total_rule_entries": 2539986
 }
